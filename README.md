@@ -72,7 +72,6 @@ Most Telegram scrapers on Apify use the **Bot API** — which cannot access memb
 |---|---|
 | Per 1,000 members extracted | **$1.00** |
 | Actor start | $0.00005 |
-| Free trial | First 1,000 members free |
 
 > Much cheaper than flat-rate competitors charging $25/month regardless of usage.
 
